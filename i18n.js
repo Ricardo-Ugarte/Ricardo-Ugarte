@@ -284,6 +284,7 @@
     'Transformemos tus datos en información procesable. Analicemos cómo podemos trabajar juntos para lograr tus objetivos comerciales.':
       "Let's turn your data into actionable information. Let's look at how we can work together to reach your business goals.",
     'Para consultas sobre proyectos y colaboraciones': 'For project inquiries and collaborations',
+    'Formulario': 'Contact form', 'Escribir mi consulta': 'Write my inquiry', 'Cuéntame qué necesitas': 'Tell me what you need', 'Escríbeme directo': 'Message me directly',
     'Para consultas rápidas y comunicación directa': 'For quick questions and direct communication', 'Conéctate conmigo': 'Connect with me',
     'Inicia la conversación': 'Start the conversation', 'Cuéntame brevemente sobre tu situación actual.': 'Tell me briefly about your current situation.',
     'Nombre completo *': 'Full name *', '¿Qué desafío estás enfrentando con tus datos? *': 'What challenge are you facing with your data? *',
